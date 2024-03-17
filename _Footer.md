@@ -1,1 +1,1 @@
-[Test](Home)
+[Return to Home Page Of Wiki](Home)
