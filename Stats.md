@@ -1,1 +1,1 @@
-Distance
+[Distance](https://github.com/MORImementos/mgtt-decomp/wiki/Distance)
